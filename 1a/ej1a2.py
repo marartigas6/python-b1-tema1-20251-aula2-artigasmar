@@ -42,6 +42,16 @@ Exemple:
 '''
 
 def sum_odd_numbers(list_numbers):
+    odd_numbers = 0
+    for number in list_numbers:
+        if type(number) != int:
+            raise ValueError('Algun numero no es un enter')
+        elif number < 0:
+            raise ValueError('algun nummero es menor que zero')
+        elif number % 2 != 0:
+            odd_numbers += number
+    return odd_numbers
+
     # Write here your code
     pass
 
