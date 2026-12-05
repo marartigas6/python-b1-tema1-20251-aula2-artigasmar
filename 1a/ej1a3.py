@@ -32,9 +32,14 @@ Exemple:
 '''
 
 def invert_text(text_chain:str):
+    if len(text_chain) == 0:
+        inverted_text = ''
+    else:
+        inverted_text = text_chain[-1] + invert_text(text_chain[:-1])
+    return inverted_text
     # Write here your code
     pass
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-# print(invert_text("Hello world!"))
+print(invert_text("Hello world!"))

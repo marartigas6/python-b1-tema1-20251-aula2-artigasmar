@@ -36,6 +36,8 @@ Exemple:
 
 def obtain_max(list_numbers):
     # Write here your code
+    max_number = max(list_numbers)
+    return max_number
     pass
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
